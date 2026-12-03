@@ -1,0 +1,80 @@
+product,issue,model_class,complaints
+Credit reporting or other personal consumer reports,Incorrect information on your report,"Credit reporting | Dispute, accuracy or use of report",17279
+Credit reporting or other personal consumer reports,Improper use of your report,"Credit reporting | Dispute, accuracy or use of report",6604
+Credit reporting or other personal consumer reports,Problem with a company's investigation into an existing problem,"Credit reporting | Dispute, accuracy or use of report",5793
+Debt collection,Attempts to collect debt not owed,Debt collection | Attempts to collect debt not owed,426
+Debt collection,Written notification about debt,Debt collection | Written notification about debt,123
+Checking or savings account,Managing an account,Checking or savings account | Managing an account,114
+Debt collection,False statements or representation,Debt collection | False statements or representation,88
+Debt collection,Took or threatened to take negative or legal action,Debt collection | Took or threatened to take negative or legal action,86
+Credit reporting or other personal consumer reports,Unable to get your credit report or credit score,Credit reporting | Unable to get your credit report or credit score,80
+Credit card,Problem with a purchase shown on your statement,Credit card | Problem with a purchase shown on your statement,54
+Credit reporting or other personal consumer reports,Problem with fraud alerts or security freezes,Credit reporting | Problem with fraud alerts or security freezes,45
+Credit card,Getting a credit card,Credit card | Getting a credit card,32
+Checking or savings account,Closing an account,Checking or savings account | Closing an account,29
+Credit reporting or other personal consumer reports,Problem with a company's investigation into an existing issue,Outside the model's classes,28
+Credit card,"Other features, terms, or problems","Credit card | Other features, terms, or problems",28
+"Money transfer, virtual currency, or money service",Fraud or scam,"Money transfer, virtual currency, or money service | Fraud or scam",27
+Credit reporting or other personal consumer reports,Credit monitoring or identity theft protection services,Outside the model's classes,24
+Credit card,Closing your account,Outside the model's classes,23
+Mortgage,Trouble during payment process,Mortgage | Trouble during payment process,23
+Checking or savings account,Problem with a lender or other company charging your account,Checking or savings account | Problem with a lender or other company charging your account,21
+Student loan,Dealing with your lender or servicer,Student loan | Dealing with your lender or servicer,21
+Credit card,Fees or interest,Credit card | Fees or interest,19
+Checking or savings account,Opening an account,Checking or savings account | Opening an account,18
+Vehicle loan or lease,Managing the loan or lease,Vehicle loan or lease | Managing the loan or lease,18
+Debt collection,Communication tactics,Debt collection | Communication tactics,16
+Vehicle loan or lease,Repossession,Outside the model's classes,16
+Mortgage,Struggling to pay mortgage,Mortgage | Struggling to pay mortgage,15
+"Money transfer, virtual currency, or money service",Other transaction problem,Outside the model's classes,14
+Credit card,Incorrect information on your report,Outside the model's classes,13
+Credit card,Struggling to pay your bill,Outside the model's classes,13
+Credit card,"Advertising and marketing, including promotional offers",Outside the model's classes,11
+Credit card,Problem when making payments,Credit card | Problem when making payments,11
+Checking or savings account,Problem caused by your funds being low,Outside the model's classes,11
+"Money transfer, virtual currency, or money service",Money was not available when promised,Outside the model's classes,10
+Student loan,Incorrect information on your report,Outside the model's classes,10
+"Payday loan, title loan, personal loan, or advance loan",Charged fees or interest you didn't expect,Outside the model's classes,10
+"Money transfer, virtual currency, or money service",Trouble accessing funds in your mobile or digital wallet,Outside the model's classes,9
+Student loan,Struggling to repay your loan,Outside the model's classes,9
+Debt collection,Electronic communications,Outside the model's classes,8
+Vehicle loan or lease,Problems at the end of the loan or lease,Outside the model's classes,8
+"Money transfer, virtual currency, or money service",Unauthorized transactions or other transaction problem,Outside the model's classes,7
+Mortgage,Applying for a mortgage or refinancing an existing mortgage,Mortgage | Applying for a mortgage or refinancing an existing mortgage,7
+Prepaid card,Trouble using the card,Outside the model's classes,7
+"Money transfer, virtual currency, or money service","Managing, opening, or closing your mobile wallet account",Outside the model's classes,6
+"Payday loan, title loan, personal loan, or advance loan",Problem when making payments,Outside the model's classes,6
+Vehicle loan or lease,Getting a loan or lease,Outside the model's classes,5
+Vehicle loan or lease,Struggling to pay your loan,Outside the model's classes,5
+"Payday loan, title loan, personal loan, or advance loan",Getting the loan,Outside the model's classes,5
+"Payday loan, title loan, personal loan, or advance loan",Struggling to pay your loan,Outside the model's classes,5
+Debt collection,Threatened to contact someone or share information improperly,Outside the model's classes,4
+Credit card,Trouble using your card,Outside the model's classes,4
+"Money transfer, virtual currency, or money service",Other service problem,Outside the model's classes,4
+Mortgage,Problem with a company's investigation into an existing problem,Outside the model's classes,4
+Prepaid card,Problem with a purchase or transfer,Outside the model's classes,4
+Mortgage,Closing on a mortgage,Outside the model's classes,3
+Debt or credit management,Confusing or missing disclosures,Outside the model's classes,3
+Debt or credit management,Didn't provide services promised,Outside the model's classes,3
+Credit card,Problem with a company's investigation into an existing problem,Outside the model's classes,2
+"Money transfer, virtual currency, or money service",Unexpected or other fees,Outside the model's classes,2
+Vehicle loan or lease,Problem with a company's investigation into an existing problem,Outside the model's classes,2
+Student loan,Problem with a company's investigation into an existing problem,Outside the model's classes,2
+"Payday loan, title loan, personal loan, or advance loan",Incorrect information on your report,Outside the model's classes,2
+Credit reporting or other personal consumer reports,Identity theft protection or other monitoring services,Outside the model's classes,1
+Credit card,Debanking,Outside the model's classes,1
+Credit card,Improper use of your report,Outside the model's classes,1
+Checking or savings account,Incorrect information on your report,Outside the model's classes,1
+"Money transfer, virtual currency, or money service",Confusing or missing disclosures,Outside the model's classes,1
+"Money transfer, virtual currency, or money service",Problem adding money,Outside the model's classes,1
+"Money transfer, virtual currency, or money service",Problem with customer service,Outside the model's classes,1
+Vehicle loan or lease,Incorrect information on your report,Outside the model's classes,1
+Student loan,Credit monitoring or identity theft protection services,Outside the model's classes,1
+"Payday loan, title loan, personal loan, or advance loan",Confusing or missing disclosures,Outside the model's classes,1
+"Payday loan, title loan, personal loan, or advance loan",Credit limit changed,Outside the model's classes,1
+"Payday loan, title loan, personal loan, or advance loan",Loan payment wasn't credited to your account,Outside the model's classes,1
+"Payday loan, title loan, personal loan, or advance loan",Problem with additional add-on products or services,Outside the model's classes,1
+"Payday loan, title loan, personal loan, or advance loan",Problem with the payoff process at the end of the loan,Outside the model's classes,1
+Prepaid card,Unexpected or other fees,Outside the model's classes,1
+Debt or credit management,Confusing or misleading advertising or marketing,Outside the model's classes,1
+Debt or credit management,Problem with customer service,Outside the model's classes,1
