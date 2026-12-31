@@ -18,7 +18,7 @@ Reports below are generated automatically by the daily job.
 ## Dashboard
 
 <!-- LIVE:START -->
-**Last run:** 2026-12-30 | **Latest receipt date checked:** 2026-12-15 | **Status:** OK
+**Last run:** 2026-12-31 | **Latest receipt date checked:** 2026-12-16 | **Status:** OK
 
 Reference window: complaints received 2026-09-29 to 2026-10-26 (677,358 complaints, 98.2% covered by the model's classes).
 
@@ -26,13 +26,13 @@ Reference window: complaints received 2026-09-29 to 2026-10-26 (677,358 complain
 
 | Received | Complaints | Coverage | PSI class mix | Largest class | Status |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-16](reports/2026-12-16.md) | 27,960 | 98.2% | 0.005 | Credit reporting / Dispute, accuracy or use of report (92.8%) | OK |
 | [2026-12-15](reports/2026-12-15.md) | 28,401 | 98.6% | 0.007 | Credit reporting / Dispute, accuracy or use of report (93.4%) | OK |
 | [2026-12-14](reports/2026-12-14.md) | 22,481 | 98.2% | 0.009 | Credit reporting / Dispute, accuracy or use of report (93.7%) | OK |
 | [2026-12-13](reports/2026-12-13.md) | 6,488 | 94.3% | 0.059 | Credit reporting / Dispute, accuracy or use of report (87.0%) | OK |
 | [2026-12-12](reports/2026-12-12.md) | 14,330 | 97.9% | 0.007 | Credit reporting / Dispute, accuracy or use of report (92.2%) | OK |
 | [2026-12-11](reports/2026-12-11.md) | 29,510 | 98.0% | 0.005 | Credit reporting / Dispute, accuracy or use of report (92.3%) | OK |
 | [2026-12-10](reports/2026-12-10.md) | 31,752 | 98.0% | 0.005 | Credit reporting / Dispute, accuracy or use of report (92.8%) | OK |
-| [2026-12-09](reports/2026-12-09.md) | 31,296 | 98.2% | 0.005 | Credit reporting / Dispute, accuracy or use of report (93.0%) | OK |
 <!-- LIVE:END -->
 
 ## Daily model evaluation
@@ -43,19 +43,19 @@ ComplaintOps data that the model never trained on. This catches a broken model u
 runtime within a day, and tracks CPU latency on a standard GitHub runner.
 
 <!-- EVAL:START -->
-**Latest (2026-12-30):** 500 held-out complaints, accuracy 82.2%, answered automatically 75.2% at 93.1% accuracy, 18.8 ms per request (p50, CPU).
+**Latest (2026-12-31):** 500 held-out complaints, accuracy 84.4%, answered automatically 73.4% at 94.3% accuracy, 14.6 ms per request (p50, CPU).
 
 ![Evaluation trend](reports/eval_trend.png)
 
 | Date | Accuracy | Auto-answered | Accuracy (auto) | p50 ms |
 | --- | --- | --- | --- | --- |
+| [2026-12-31](reports/eval/2026-12-31.md) | 84.4% | 73.4% | 94.3% | 14.6 |
 | [2026-12-30](reports/eval/2026-12-30.md) | 82.2% | 75.2% | 93.1% | 18.8 |
 | [2026-12-29](reports/eval/2026-12-29.md) | 86.0% | 72.8% | 95.3% | 25.3 |
 | [2026-12-28](reports/eval/2026-12-28.md) | 82.6% | 70.2% | 95.4% | 29.3 |
 | [2026-12-27](reports/eval/2026-12-27.md) | 82.2% | 69.4% | 94.8% | 67.7 |
 | [2026-12-26](reports/eval/2026-12-26.md) | 84.0% | 73.2% | 94.0% | 61.7 |
 | [2026-12-25](reports/eval/2026-12-25.md) | 82.4% | 67.6% | 95.3% | 18.7 |
-| [2026-12-24](reports/eval/2026-12-24.md) | 81.4% | 69.4% | 92.5% | 15.9 |
 <!-- EVAL:END -->
 
 ## Status rules
